@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://loop8omega.github.io/desert-living/sitemap.xml
